@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Local-first geochemistry plotting desktop application"
 authors = ["GeoPlot contributors"]
 edition = "2024"
+license-file = "LICENSE"
 rust-version = "1.85"
 
 [lib]
