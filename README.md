@@ -1,5 +1,7 @@
 # GeoPlot
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 <p align="center">
   <img src="apps/desktop/src/assets/geoplot-icon-master.png" alt="GeoPlot icon" width="144">
 </p>
@@ -97,7 +99,7 @@ excluded from source control.
 ## License and attribution
 
 The bundled scientific engine is derived from GeoSkills and remains covered by
-the repository's MIT license and original copyright notice. The GeoPlot product
+the repository's [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) and original copyright notice. Third-party materials remain subject to their respective licenses. The GeoPlot product
 name and icon identify this standalone desktop distribution.
 
 ## Security
